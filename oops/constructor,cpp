@@ -1,0 +1,32 @@
+#include <bits/stdc++.h>
+using namespace std;
+class student{
+    string name="harsh";
+    int age=21;
+    public:
+    student(){
+        cout<<"hi ishaaa"<<endl;
+    }
+    student(int a){
+        cout<<a<<endl;
+    }
+    student(string name,int age){
+        this->name=name;
+        this->age=age;
+        cout<<this->name<<" "<<this->age<<endl;
+    }
+    void display(){
+        cout<<name<<" "<<age<<endl;
+    }
+
+};
+int main()
+{
+    student isha(3);
+    // student shivam(1,2);
+    student harsh("harsh",21);
+
+    
+    // harsh.display();
+return 0;
+}

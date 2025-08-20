@@ -1,0 +1,15 @@
+#include<iostream>
+using namespace std;
+int main()
+{
+    //input data
+    int arr[6];
+    for(int i=0;i<6;i++)
+    {
+        cin>>arr[i];
+    }
+    //output dat
+    for(int i=0;i<6;i++){
+        cout<<arr[i]*2<<" ";
+    }
+}
